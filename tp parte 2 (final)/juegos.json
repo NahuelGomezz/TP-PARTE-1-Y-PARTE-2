@@ -1,0 +1,62 @@
+[
+    {
+        "nombre": "Hollow Knight",
+        "desarrolladora": "teamcherry",
+        "precio": 3500.0,
+        "copias_vendidas": 151
+    },
+    {
+        "nombre": "Hollow Knight Silksong",
+        "desarrolladora": "teamcherry",
+        "precio": 4200.0,
+        "copias_vendidas": 81
+    },
+    {
+        "nombre": "Stardew Valley",
+        "desarrolladora": "concernedape",
+        "precio": 2500.0,
+        "copias_vendidas": 200
+    },
+    {
+        "nombre": "Celeste",
+        "desarrolladora": "maddymakes",
+        "precio": 2800.0,
+        "copias_vendidas": 120
+    },
+    {
+        "nombre": "Celeste 2",
+        "desarrolladora": "maddymakes",
+        "precio": 3100.0,
+        "copias_vendidas": 45
+    },
+    {
+        "nombre": "Shadow Realm",
+        "desarrolladora": "indiedev",
+        "precio": 1999.0,
+        "copias_vendidas": 340
+    },
+    {
+        "nombre": "Neon Drift",
+        "desarrolladora": "indiedev",
+        "precio": 2499.0,
+        "copias_vendidas": 210
+    },
+    {
+        "nombre": "Lost Echoes",
+        "desarrolladora": "indiedev",
+        "precio": 1799.0,
+        "copias_vendidas": 580
+    },
+    {
+        "nombre": "Void Runner",
+        "desarrolladora": "indiedev",
+        "precio": 2999.0,
+        "copias_vendidas": 95
+    },
+    {
+        "nombre": "tulu",
+        "desarrolladora": "indiedev",
+        "precio": 8000.0,
+        "copias_vendidas": 1
+    }
+]

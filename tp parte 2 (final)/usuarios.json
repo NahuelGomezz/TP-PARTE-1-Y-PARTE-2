@@ -1,0 +1,31 @@
+[
+    {
+        "usuario": "player01",
+        "contrasenia": "papafrita",
+        "rol": "jugador",
+        "nombre": "Carlos Ramirez",
+        "pais": "Argentina",
+        "rango": "Oro",
+        "nivel": 42,
+        "horas_jugadas": 1380,
+        "logros": 27
+    },
+    {
+        "usuario": "indiedev",
+        "contrasenia": "devcode456",
+        "rol": "desarrolladora",
+        "nombre_estudio": "PixelForge Studios",
+        "pais": "Argentina",
+        "genero_principal": "Aventura / Plataformas",
+        "juegos_publicados": 4,
+        "empleados": 12,
+        "anio_fundacion": 2018
+    },
+    {
+        "usuario": "adminplat",
+        "contrasenia": "admin789",
+        "rol": "administrador",
+        "nombre": "Admin Principal",
+        "pais": "Argentina"
+    }
+]

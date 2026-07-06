@@ -1,0 +1,26 @@
+[
+    {
+        "jugador": "player01",
+        "juego": "Hollow Knight Silksong",
+        "desarrolladora": "teamcherry",
+        "precio": 4200.0,
+        "metodo_pago": "Tarjeta de Credito",
+        "fecha": "2026-07-01"
+    },
+    {
+        "jugador": "player01",
+        "juego": "Hollow Knight",
+        "desarrolladora": "teamcherry",
+        "precio": 3500.0,
+        "metodo_pago": "MercadoPago",
+        "fecha": "2026-07-01"
+    },
+    {
+        "jugador": "player01",
+        "juego": "tulu",
+        "desarrolladora": "indiedev",
+        "precio": 8000.0,
+        "metodo_pago": "MercadoPago",
+        "fecha": "2026-07-01"
+    }
+]

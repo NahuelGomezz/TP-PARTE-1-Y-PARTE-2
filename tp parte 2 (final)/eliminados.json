@@ -1,0 +1,13 @@
+[
+    {
+        "usuario": "juan",
+        "contrasenia": "papafrita2",
+        "rol": "jugador",
+        "nombre": "juan cruz",
+        "pais": "peru",
+        "rango": "Bronce",
+        "nivel": 1,
+        "horas_jugadas": 0,
+        "logros": 0
+    }
+]
